@@ -11,10 +11,10 @@ Every once in a while you may run into an issue with the application which may p
 ## Troubleshooting Steps
 
 1. Locate the application log directory:
-   **Windows:** `%APPDATA%/Beacon/log`
-   **Linux, Mac OS and other *NIX:** `~/.beacon/log` (e.g. `/home/<user>/.beacon/log`)
+   * **Windows:** `%APPDATA%/Beacon/log`
+   * **Linux, Mac OS and other UNIX compatible systems:** `~/.beacon/log` (e.g. `/home/<user>/.beacon/log`)
 2. Open `latest.log` and check for obvious problems
-3. If nothing stands out, open an issue and attach `latest.log` as is to your ticket
+3. If nothing stands out, open an issue and attach `latest.log` to your ticket (*Important:* Do not change or edit the log; Do not paste it directly into the ticket)
 
 *Important:* Sometimes you may be asked to upload prior log files. These files may be located within the same directory as `latest.log` and are written in order of their respective numbering (e.g. `beacon.log.1` contains the log of a later application startup than `beacon.log.2`). Up to 10 application starts are retained by the application by default.
 
